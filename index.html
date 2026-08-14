@@ -1,0 +1,314 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Cornicopia LLC - Global Sourcing Excellence</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800&amp;family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-background": "#1a1c1c",
+                        "on-error": "#ffffff",
+                        "on-tertiary-container": "#6d87b3",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-tint": "#476083",
+                        "surface-dim": "#dadada",
+                        "secondary-fixed-dim": "#ffb86f",
+                        "surface-bright": "#f9f9f9",
+                        "on-primary-fixed": "#001c3a",
+                        "outline": "#74777f",
+                        "tertiary-container": "#001e41",
+                        "on-surface-variant": "#43474e",
+                        "on-tertiary": "#ffffff",
+                        "surface-variant": "#e2e2e2",
+                        "on-secondary-fixed": "#2c1600",
+                        "secondary-container": "#fe9800",
+                        "tertiary": "#000513",
+                        "inverse-surface": "#2f3131",
+                        "primary-fixed": "#d4e3ff",
+                        "on-error-container": "#93000a",
+                        "inverse-primary": "#afc8f0",
+                        "on-primary-fixed-variant": "#2f486a",
+                        "error": "#ba1a1a",
+                        "surface": "#f9f9f9",
+                        "surface-container-low": "#f3f3f3",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed": "#ffdcbd",
+                        "surface-container-highest": "#e2e2e2",
+                        "tertiary-fixed": "#d6e3ff",
+                        "tertiary-fixed-dim": "#adc7f7",
+                        "inverse-on-surface": "#f1f1f1",
+                        "primary-container": "#001f3f",
+                        "on-secondary": "#ffffff",
+                        "background": "#f9f9f9",
+                        "secondary": "#8a5100",
+                        "primary-fixed-dim": "#afc8f0",
+                        "on-tertiary-fixed-variant": "#2d476f",
+                        "outline-variant": "#c4c6cf",
+                        "on-secondary-fixed-variant": "#693c00",
+                        "on-primary": "#ffffff",
+                        "on-primary-container": "#6f88ad",
+                        "on-surface": "#1a1c1c",
+                        "surface-container": "#eeeeee",
+                        "on-tertiary-fixed": "#001b3c",
+                        "surface-container-high": "#e8e8e8",
+                        "on-secondary-container": "#643900",
+                        "primary": "#000613"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "margin-mobile": "20px",
+                        "unit": "8px",
+                        "margin-desktop": "64px",
+                        "section-padding": "80px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Montserrat"],
+                        "body-lg": ["Inter"],
+                        "headline-md": ["Montserrat"],
+                        "display-lg": ["Montserrat"],
+                        "headline-lg": ["Montserrat"],
+                        "label-sm": ["Inter"],
+                        "label-bold": ["Inter"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["32px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "1.3", "fontWeight": "700" }],
+                        "display-lg": ["64px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "headline-lg": ["40px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "label-sm": ["12px", { "lineHeight": "1.2", "fontWeight": "500" }],
+                        "label-bold": ["14px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .fill-icon {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="bg-surface dark:bg-on-background w-full top-0 sticky z-50 border-b border-outline-variant dark:border-outline">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<a class="text-headline-md font-headline-md font-bold text-primary dark:text-primary-fixed tracking-tight" href="#">
+                Cornicopia LLC
+            </a>
+<!-- Desktop Nav -->
+<nav class="hidden md:flex items-center gap-gutter">
+<a class="text-secondary font-bold border-b-2 border-secondary pb-1 text-label-bold font-label-bold" data-en="Home" data-fr="Accueil" href="#">Home</a>
+<a class="text-on-surface dark:text-surface-variant font-label-bold text-label-bold hover:text-secondary transition-colors duration-200" data-en="Sectors" data-fr="Secteurs" href="#sectors">Sectors</a>
+<a class="text-on-surface dark:text-surface-variant font-label-bold text-label-bold hover:text-secondary transition-colors duration-200" data-en="Why Us" data-fr="Pourquoi Nous" href="#why-us">Why Us</a>
+<div class="flex items-center gap-2 border-l border-outline-variant pl-4 ml-2">
+<button class="text-on-surface dark:text-surface-variant font-label-bold text-label-bold hover:text-secondary transition-colors duration-200" id="lang-toggle">
+<span id="current-lang" class="">EN/FR</span>
+</button>
+
+</div>
+</nav>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden text-on-surface p-2">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</div>
+</header>
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="relative pt-24 pb-32 px-margin-mobile md:px-margin-desktop bg-surface-container-low overflow-hidden">
+<div class="absolute inset-0 z-0 opacity-20">
+<div class="bg-cover bg-center w-full h-full grayscale" data-alt="A massive, modern industrial port at dawn, featuring rows of shipping containers and massive cranes, bathed in a cool, high-contrast light-mode aesthetic with deep navy and subtle gold accents. The mood is authoritative and globally connected, emphasizing large-scale logistics and sourcing power. Highly detailed, cinematic composition." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAsyYzi5xFf9wt2LXcfHRGAtmXGy6pNYf325QYstqewU5j21WT9lzIH030LR_VP0_JUgMdQ9A_BOQy0UUUIHzRFkBsJUd6zWeQm3QJWYXuZn8ZtM6hiK2pzMCtm5SRQJxd4zGxJbWxTGdNluUbGACocmhsFWMivR-Lcvqc-zvv2Urc5UmXlMSUdtsacg47ziiPtO2RYJ3xoR6zyOKWoz6NHVlEF-H5J3woGpIP5w-dBYcxir2WAWNgg')"></div>
+</div>
+<div class="max-w-container-max mx-auto relative z-10 grid md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-8 lg:col-span-7">
+<h1 class="font-display-lg text-display-lg md:text-[80px] text-primary mb-6 leading-[1.05]" data-en="We bring you quality sources with unbeatable prices." data-fr="Nous vous apportons des sources de qualité à des prix imbattables.">
+                        We bring you quality sources with unbeatable prices.
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-2xl" data-en="Global reach. Institutional reliability. Accelerate your B2B supply chain with our verified sourcing network." data-fr="Portée mondiale. Fiabilité institutionnelle. Accélérez votre chaîne d'approvisionnement B2B avec notre réseau de sourcing vérifié.">
+                        Global reach. Institutional reliability. Accelerate your B2B supply chain with our verified sourcing network.
+                    </p>
+<a class="inline-flex items-center justify-center bg-secondary-container text-on-secondary-container px-10 py-5 rounded uppercase font-label-bold text-[16px] tracking-wide hover:bg-secondary hover:text-on-secondary transition-all duration-300 shadow-[0_8px_24px_rgba(254,152,0,0.2)] active:scale-95" data-en="Source With Us Today" data-fr="Sourcez avec nous aujourd'hui" href="#sectors">
+                        Source With Us Today
+                    </a>
+</div>
+</div>
+</section>
+<!-- Our Sectors -->
+<section class="py-section-padding px-margin-mobile md:px-margin-desktop bg-surface" id="sectors">
+<div class="max-w-container-max mx-auto">
+<div class="mb-16 md:mb-20 text-center">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-4" data-en="Our Sourcing Sectors" data-fr="Nos Secteurs de Sourcing">Our Sourcing Sectors</h2>
+<div class="w-24 h-1 bg-secondary mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Sector 1 -->
+<div class="bg-surface-container-lowest border border-outline-variant p-6 rounded-lg hover:shadow-[0_8px_24px_rgba(0,0,0,0.08)] transition-shadow duration-300 flex flex-col">
+<div class="w-14 h-14 bg-primary-fixed rounded-full flex items-center justify-center mb-6 text-on-primary-fixed">
+<span class="material-symbols-outlined text-3xl">agriculture</span>
+</div>
+<h3 class="font-headline-md text-[20px] mb-3 text-primary" data-en="Wheat &amp; Agricultural Products" data-fr="Blé et produits agricoles">Wheat &amp; Agricultural Products</h3>
+<p class="text-on-surface-variant text-sm mb-6 flex-grow" data-en="Bulk sourcing of premium grains and agri-commodities." data-fr="Sourcing en vrac de céréales et matières premières agricoles de qualité supérieure.">Bulk sourcing of premium grains and agri-commodities.</p>
+<button class="w-full border-2 border-primary text-primary py-3 uppercase font-label-bold text-label-bold hover:bg-primary hover:text-on-primary transition-colors" data-en="Get Quote" data-fr="Obtenir un Devis">Get Quote</button>
+</div>
+<!-- Sector 2 -->
+<div class="bg-surface-container-lowest border border-outline-variant p-6 rounded-lg hover:shadow-[0_8px_24px_rgba(0,0,0,0.08)] transition-shadow duration-300 flex flex-col">
+<div class="w-14 h-14 bg-primary-fixed rounded-full flex items-center justify-center mb-6 text-on-primary-fixed">
+<span class="material-symbols-outlined text-3xl">construction</span>
+</div>
+<h3 class="font-headline-md text-[20px] mb-3 text-primary" data-en="Construction Materials" data-fr="Matériaux de construction">Construction Materials</h3>
+<p class="text-on-surface-variant text-sm mb-6 flex-grow" data-en="Industrial-grade steel, cement, and structural components." data-fr="Acier, ciment et composants structurels de qualité industrielle.">Industrial-grade steel, cement, and structural components.</p>
+<button class="w-full border-2 border-primary text-primary py-3 uppercase font-label-bold text-label-bold hover:bg-primary hover:text-on-primary transition-colors" data-en="Get Quote" data-fr="Obtenir un Devis">Get Quote</button>
+</div>
+<!-- Sector 3 -->
+<div class="bg-surface-container-lowest border border-outline-variant p-6 rounded-lg hover:shadow-[0_8px_24px_rgba(0,0,0,0.08)] transition-shadow duration-300 flex flex-col">
+<div class="w-14 h-14 bg-primary-fixed rounded-full flex items-center justify-center mb-6 text-on-primary-fixed">
+<span class="material-symbols-outlined text-3xl">medical_services</span>
+</div>
+<h3 class="font-headline-md text-[20px] mb-3 text-primary" data-en="Healthcare" data-fr="Santé et équipements médicaux">Healthcare</h3>
+<p class="text-on-surface-variant text-sm mb-6 flex-grow" data-en="Certified medical devices and high-volume PPE supplies." data-fr="Dispositifs médicaux certifiés et fournitures EPI à haut volume.">Certified medical devices and high-volume PPE supplies.</p>
+<button class="w-full border-2 border-primary text-primary py-3 uppercase font-label-bold text-label-bold hover:bg-primary hover:text-on-primary transition-colors" data-en="Get Quote" data-fr="Obtenir un Devis">Get Quote</button>
+</div>
+<!-- Sector 4 -->
+<div class="bg-surface-container-lowest border border-outline-variant p-6 rounded-lg hover:shadow-[0_8px_24px_rgba(0,0,0,0.08)] transition-shadow duration-300 flex flex-col">
+<div class="w-14 h-14 bg-primary-fixed rounded-full flex items-center justify-center mb-6 text-on-primary-fixed">
+<span class="material-symbols-outlined text-3xl">precision_manufacturing</span>
+</div>
+<h3 class="font-headline-md text-[20px] mb-3 text-primary" data-en="Heavy Machinery" data-fr="Machinerie lourde">Heavy Machinery</h3>
+<p class="text-on-surface-variant text-sm mb-6 flex-grow" data-en="Industrial plant equipment and large-scale manufacturing tools." data-fr="Équipement d'usine industrielle et outils de fabrication à grande échelle.">Industrial plant equipment and large-scale manufacturing tools.</p>
+<button class="w-full border-2 border-primary text-primary py-3 uppercase font-label-bold text-label-bold hover:bg-primary hover:text-on-primary transition-colors" data-en="Get Quote" data-fr="Obtenir un Devis">Get Quote</button>
+</div>
+</div>
+</div>
+</section>
+<!-- High-Urgency Advertising Banner -->
+<section class="bg-primary-container text-on-primary-container py-12 px-margin-mobile md:px-margin-desktop border-y-4 border-secondary-container">
+<div class="max-w-container-max mx-auto flex flex-col md:flex-row items-center gap-8 justify-center">
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-5xl text-secondary-container fill-icon">local_shipping</span>
+<h3 class="font-headline-md text-headline-md md:text-[32px] text-on-primary m-0 text-center w-full" data-en="Ready to maximize your margins? Unlock exclusive bulk pricing today. Email our sourcing experts now for a lightning-fast custom quote!" data-fr="Prêt à maximiser vos marges ? Débloquez dès aujourd'hui des tarifs de gros exclusifs. Envoyez un e-mail à nos experts en sourcing dès maintenant pour un devis personnalisé ultra-rapide !">Ready to maximize your margins? Unlock exclusive bulk pricing today. Email our sourcing experts now for a lightning-fast custom quote!</h3>
+</div>
+
+</div>
+</section>
+<!-- Why Us Banner -->
+<section class="py-section-padding px-margin-mobile md:px-margin-desktop bg-surface-container-low" id="why-us">
+<div class="max-w-container-max mx-auto">
+<div class="grid md:grid-cols-2 gap-16 items-center">
+<div>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-8" data-en="Why Choose Cornicopia" data-fr="Pourquoi choisir Cornicopia">Why Choose Cornicopia</h2>
+<div class="space-y-8">
+<div class="flex gap-4">
+<div class="mt-1"><span class="material-symbols-outlined text-secondary text-3xl">verified</span></div>
+<div>
+<h4 class="font-headline-md text-[20px] text-primary mb-1" data-en="Unbeatable Prices" data-fr="Prix Imbattables">Unbeatable Prices</h4>
+<p class="text-on-surface-variant text-sm" data-en="Direct-to-factory relationships ensure maximum margin retention for your enterprise." data-fr="Les relations directes avec l'usine garantissent une rétention maximale de la marge pour votre entreprise.">Direct-to-factory relationships ensure maximum margin retention for your enterprise.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="mt-1"><span class="material-symbols-outlined text-secondary text-3xl">fact_check</span></div>
+<div>
+<h4 class="font-headline-md text-[20px] text-primary mb-1" data-en="Rigorous Quality Control" data-fr="Contrôle Qualité Rigoureux">Rigorous Quality Control</h4>
+<p class="text-on-surface-variant text-sm" data-en="ISO-certified inspection protocols on every shipment before departure." data-fr="Protocoles d'inspection certifiés ISO sur chaque expédition avant le départ.">ISO-certified inspection protocols on every shipment before departure.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="mt-1"><span class="material-symbols-outlined text-secondary text-3xl">public</span></div>
+<div>
+<h4 class="font-headline-md text-[20px] text-primary mb-1" data-en="Global Network" data-fr="Réseau Mondial">Global Network</h4>
+<p class="text-on-surface-variant text-sm" data-en="Access to vetted suppliers across 40+ countries specializing in industrial scale." data-fr="Accès à des fournisseurs vérifiés dans plus de 40 pays spécialisés dans l'échelle industrielle.">Access to vetted suppliers across 40+ countries specializing in industrial scale.</p>
+</div>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-on-background dark:bg-surface-container-lowest full-width bg-on-background dark:bg-surface-variant">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter px-margin-mobile md:px-margin-desktop py-section-padding max-w-container-max mx-auto">
+<!-- Brand Column -->
+<div class="flex flex-col gap-4">
+<div class="text-headline-md font-headline-md text-surface dark:text-primary">Cornicopia LLC</div>
+<p class="font-body-md text-body-md text-surface-variant dark:text-on-surface-variant opacity-80" data-en="Institutional B2B Sourcing globally." data-fr="Sourcing B2B institutionnel à l'échelle mondiale.">
+                    Institutional B2B Sourcing globally.
+                </p>
+</div>
+<!-- Links Column -->
+<div class="flex flex-col gap-3">
+<h4 class="text-surface font-label-bold mb-2 uppercase tracking-wider" data-en="Navigation" data-fr="Navigation">Navigation</h4>
+<a class="text-surface-variant dark:text-on-surface-variant hover:text-secondary-fixed transition-colors font-body-md text-body-md" data-en="Sectors" data-fr="Secteurs" href="#sectors">Sectors</a>
+<a class="text-surface-variant dark:text-on-surface-variant hover:text-secondary-fixed transition-colors font-body-md text-body-md" data-en="Why Us" data-fr="Pourquoi Nous" href="#why-us">Why Us</a>
+<a class="text-surface-variant dark:text-on-surface-variant hover:text-secondary-fixed transition-colors font-body-md text-body-md" data-en="Privacy Policy" data-fr="Politique de Confidentialité" href="#">Privacy Policy</a>
+<a class="text-surface-variant dark:text-on-surface-variant hover:text-secondary-fixed transition-colors font-body-md text-body-md" data-en="Terms of Service" data-fr="Conditions d'Utilisation" href="#">Terms of Service</a>
+</div>
+<!-- Contact Column -->
+<div class="flex flex-col gap-3" id="contact">
+<h4 class="text-surface font-label-bold mb-2 uppercase tracking-wider" data-en="Contact" data-fr="Contact">Contact</h4>
+<a class="text-surface-variant dark:text-on-surface-variant hover:text-secondary-fixed transition-colors font-body-md text-body-md flex items-center gap-2" href="mailto:info@cornicopia.com">
+<span class="material-symbols-outlined text-sm">mail</span> info@cornicopia.com
+                </a>
+<div class="mt-4 pt-4 border-t border-surface-tint/30">
+<button class="text-surface-variant hover:text-secondary-fixed transition-colors text-sm font-label-bold uppercase" id="footer-lang-toggle">
+<span id="footer-current-lang" class="">FR/EN Toggle</span>
+</button>
+</div>
+</div>
+<!-- Copyright Row -->
+<div class="md:col-span-3 mt-8 pt-8 border-t border-surface-tint/30 text-center md:text-left">
+<p class="font-body-md text-sm text-surface-variant dark:text-on-surface-variant opacity-60">
+                    © 2024 Cornicopia LLC. All rights reserved. | Sourcing Excellence.
+                </p>
+</div>
+</div>
+</footer>
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            let currentLang = 'en';
+            const toggleBtns = [document.getElementById('lang-toggle'), document.getElementById('footer-lang-toggle')];
+            const translatableElements = document.querySelectorAll('[data-en][data-fr]');
+
+            const updateLanguage = () => {
+                translatableElements.forEach(el => {
+                    if(el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
+                        el.placeholder = el.getAttribute(`data-${currentLang}`);
+                    } else {
+                        el.textContent = el.getAttribute(`data-${currentLang}`);
+                    }
+                });
+            };
+
+            toggleBtns.forEach(btn => {
+                if(btn) {
+                    btn.addEventListener('click', (e) => {
+                        e.preventDefault();
+                        currentLang = currentLang === 'en' ? 'fr' : 'en';
+                        updateLanguage();
+                    });
+                }
+            });
+        });
+    </script>
+
+
+</body></html>
